@@ -1,0 +1,15 @@
+{
+ "client_id": "https://raw.githubusercontent.com/VengeanceX69/cimd-test/main/client.json",
+ "client_name": "cimd-test",
+ "redirect_uris": [
+  "https://example.com/cb"
+ ],
+ "grant_types": [
+  "authorization_code",
+  "refresh_token"
+ ],
+ "response_types": [
+  "code"
+ ],
+ "token_endpoint_auth_method": "none"
+}
